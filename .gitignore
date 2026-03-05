@@ -1,0 +1,9 @@
+.venv/
+screenshots/
+trimmed/
+output.pdf
+auth_state.json
+test_crop.png
+viewer_inspect.png
+viewer_body.html
+__pycache__/
